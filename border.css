@@ -1,0 +1,14 @@
+h2{
+    border-style: solid;
+    border-color: chocolate;
+    padding: 10px 20px 10px 500px;
+    box-shadow: 0px 0px 10px rgb(159, 9, 204);
+    border-radius: 10px;
+}
+
+p{
+    border-left-style: 10px;
+    border-right-style: 20px;
+    border-bottom-style:dotted;
+    
+}

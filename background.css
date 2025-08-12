@@ -1,0 +1,13 @@
+body{
+    background-image:url('https://static1.colliderimages.com/wordpress/wp-content/uploads/2023/07/mickey-mouse-gloves.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+
+}
+html, body{
+    height: 100%;
+}
+
+p{background: linear-gradient(to right ,green 0% ,pink 44% ,purple 33%);}
+

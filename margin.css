@@ -1,0 +1,11 @@
+#box1{
+    background-color: palevioletred;
+    width: 200px;
+    height: 200px;
+    padding: 30px;
+    margin-left: 50px;
+}
+
+img{
+    float:left;
+}

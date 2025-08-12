@@ -1,0 +1,35 @@
+/* *{
+    color: #e40808;
+} */
+/* 
+p{
+    color: #0ea3c8;
+} */
+
+/* #abc{
+    color: #0bcc7f;
+} */
+
+/* .efg{
+    color: bisque;
+}
+
+[type="password"]{
+    color: aqua;
+} */
+
+/* div p{
+    color: brown;
+} */
+
+/* div>p{
+    color: blue;
+} */
+/* 
+h1+p{
+    color: aquamarine;
+} */
+
+h2~p{
+    color: rgb(236, 102, 19);
+}

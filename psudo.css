@@ -1,0 +1,41 @@
+h1:hover{
+    color:aqua;
+    font-size:155px;
+}
+
+h1:active{
+    color: aquamarine;
+}
+
+input:focus{
+    color: brown;
+    background-color: antiquewhite;
+}
+
+a:link{
+    color:green;
+}
+
+a:visited{
+    color: rgb(232, 0, 0);
+}
+
+li:nth-child(odd){
+    color: red;
+}
+
+p::selection{
+    background-color: aqua;
+    color: aquamarine;
+}
+
+h1::after{
+    content: "!";
+    color: plum;
+}
+
+p::first-letter{
+    color: peru;
+    font-size: 100px;
+    font-weight: bold;
+}
